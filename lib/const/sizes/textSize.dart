@@ -1,0 +1,45 @@
+import 'package:flutter/material.dart';
+
+class TextSize{
+  static double text10(BuildContext context) => MediaQuery.of(context).size.width * 0.026;
+  static double text10_5(BuildContext context) => MediaQuery.of(context).size.width * 0.027325;
+  static double text11(BuildContext context) => MediaQuery.of(context).size.width * 0.02865;
+  static double text11_5(BuildContext context) => MediaQuery.of(context).size.width * 0.029975;
+  static double text12(BuildContext context) => MediaQuery.of(context).size.width * 0.0313;
+  static double text12_5(BuildContext context) => MediaQuery.of(context).size.width * 0.032625;
+  static double text13(BuildContext context) => MediaQuery.of(context).size.width * 0.03395;
+  static double text13_5(BuildContext context) => MediaQuery.of(context).size.width * 0.035275;
+  static double text14(BuildContext context) => MediaQuery.of(context).size.width * 0.0366;
+  static double text14_5(BuildContext context) => MediaQuery.of(context).size.width * 0.037925;
+  static double text15(BuildContext context) => MediaQuery.of(context).size.width * 0.03925;
+  static double text15_5(BuildContext context) => MediaQuery.of(context).size.width * 0.040575;
+  static double text16(BuildContext context) => MediaQuery.of(context).size.width * 0.0419;
+  static double text16_5(BuildContext context) => MediaQuery.of(context).size.width * 0.043225;
+  static double text17(BuildContext context) => MediaQuery.of(context).size.width * 0.04455;
+  static double text17_5(BuildContext context) => MediaQuery.of(context).size.width * 0.045875;
+  static double text18(BuildContext context) => MediaQuery.of(context).size.width * 0.0472;
+  static double text18_5(BuildContext context) => MediaQuery.of(context).size.width * 0.048525;
+  static double text19(BuildContext context) => MediaQuery.of(context).size.width * 0.04985;
+  static double text19_5(BuildContext context) => MediaQuery.of(context).size.width * 0.051175;
+  static double text20(BuildContext context) => MediaQuery.of(context).size.width * 0.0525;
+  static double text20_5(BuildContext context) => MediaQuery.of(context).size.width * 0.053825;
+  static double text21(BuildContext context) => MediaQuery.of(context).size.width * 0.05515;
+  static double text21_5(BuildContext context) => MediaQuery.of(context).size.width * 0.056475;
+  static double text22(BuildContext context) => MediaQuery.of(context).size.width * 0.0578;
+  static double text22_5(BuildContext context) => MediaQuery.of(context).size.width * 0.059125;
+  static double text23(BuildContext context) => MediaQuery.of(context).size.width * 0.06045;
+  static double text23_5(BuildContext context) => MediaQuery.of(context).size.width * 0.061775;
+  static double text24(BuildContext context) => MediaQuery.of(context).size.width * 0.0631;
+  static double text24_5(BuildContext context) => MediaQuery.of(context).size.width * 0.064425;
+  static double text25(BuildContext context) => MediaQuery.of(context).size.width * 0.06575;
+  static double text25_5(BuildContext context) => MediaQuery.of(context).size.width * 0.067075;
+  static double text26(BuildContext context) => MediaQuery.of(context).size.width * 0.0684;
+  static double text26_5(BuildContext context) => MediaQuery.of(context).size.width * 0.069725;
+  static double text27(BuildContext context) => MediaQuery.of(context).size.width * 0.07105;
+  static double text27_5(BuildContext context) => MediaQuery.of(context).size.width * 0.072375;
+  static double text28(BuildContext context) => MediaQuery.of(context).size.width * 0.0737;
+  static double text28_5(BuildContext context) => MediaQuery.of(context).size.width * 0.075025;
+  static double text29(BuildContext context) => MediaQuery.of(context).size.width * 0.07635;
+  static double text29_5(BuildContext context) => MediaQuery.of(context).size.width * 0.077675;
+  static double text30(BuildContext context) => MediaQuery.of(context).size.width * 0.079;
+}
